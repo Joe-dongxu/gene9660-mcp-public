@@ -1,0 +1,33 @@
+{
+  "name": "empty-block-no-acquisition",
+  "well_count": 96,
+  "cover_temperature_c": 105,
+  "tube_volume_ul": 20,
+  "stages": [
+    {
+      "repetitions": 1,
+      "steps": [
+        {
+          "temperature_c": 95,
+          "hold_seconds": 60,
+          "acquire": false
+        }
+      ]
+    },
+    {
+      "repetitions": 40,
+      "steps": [
+        {
+          "temperature_c": 95,
+          "hold_seconds": 10,
+          "acquire": false
+        },
+        {
+          "temperature_c": 55,
+          "hold_seconds": 10,
+          "acquire": false
+        }
+      ]
+    }
+  ]
+}

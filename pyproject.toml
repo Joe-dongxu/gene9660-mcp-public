@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gene9660-mcp"
+version = "0.4.0"
+description = "Local MCP server for the Gene-9660 96-well PCR instrument"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "pyserial>=3.5,<4"]
+
+[project.optional-dependencies]
+reports = ["matplotlib==3.11.2"]
+
+[project.scripts]
+pcr-mhs = "pcr_mhs.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

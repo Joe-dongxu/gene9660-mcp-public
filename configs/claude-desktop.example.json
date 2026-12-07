@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gene9660-scaffold": {
+      "command": "C:\\PCR\\gene9660-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "pcr_mhs", "--project-root", "C:\\PCR\\gene9660-mcp"],
+      "env": {"PYTHONUTF8": "1"}
+    }
+  }
+}

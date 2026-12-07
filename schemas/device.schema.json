@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project device description (not an official MHS schema)",
+  "type": "object",
+  "required": [
+    "format_version",
+    "node_id",
+    "software_identified",
+    "instrument_model",
+    "well_count",
+    "stage",
+    "hardware_verified",
+    "limits"
+  ],
+  "properties": {
+    "format_version": {
+      "const": "0.2"
+    },
+    "node_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "software_identified": {
+      "const": "Gene-9660"
+    },
+    "instrument_model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "serial_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "firmware_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "feature_profile": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "well_count": {
+      "const": 96
+    },
+    "stage": {
+      "const": "implemented_offline"
+    },
+    "hardware_verified": {
+      "const": false
+    },
+    "limits": {
+      "type": "object",
+      "required": [
+        "temperature_c",
+        "hold_seconds",
+        "max_cycles",
+        "channels",
+        "sample_volume_ul"
+      ],
+      "additionalProperties": {
+        "type": "null"
+      }
+    }
+  }
+}

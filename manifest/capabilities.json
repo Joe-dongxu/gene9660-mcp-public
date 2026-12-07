@@ -1,0 +1,343 @@
+{
+  "format_version": "0.2",
+  "validation_record": "docs/验证记录.md",
+  "capabilities": [
+    {
+      "id": "get_project_info",
+      "implementation": "available",
+      "scope": "local_metadata",
+      "validation": "framework_tested",
+      "description": "项目身份与实际实现阶段",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "list_capabilities",
+      "implementation": "available",
+      "scope": "local_metadata",
+      "validation": "framework_tested",
+      "description": "能力/条件/验证清单",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "get_status",
+      "implementation": "available",
+      "scope": "backend_observation",
+      "validation": "injected_transport_tested",
+      "description": "节点或末次设备观测，含stale",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "validate_program",
+      "implementation": "available",
+      "scope": "structure_only",
+      "validation": "framework_tested",
+      "description": "自定义草稿结构检查，不是设备限值校验",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "save_program_draft",
+      "implementation": "available",
+      "scope": "local_write",
+      "validation": "framework_tested",
+      "description": "固定程序草稿与指纹",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "list_experiment_files",
+      "implementation": "available",
+      "scope": "offline_data",
+      "validation": "real_file_tested",
+      "description": "列出配置目录中的实验与模板",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "inspect_experiment_file",
+      "implementation": "available",
+      "scope": "offline_data",
+      "validation": "real_file_tested",
+      "description": "容器及指纹检查",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "read_experiment_file",
+      "implementation": "available",
+      "scope": "offline_data",
+      "validation": "real_file_tested",
+      "description": "纯数据NRBF读取与分页",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "get_fluorescence_curves",
+      "implementation": "available",
+      "scope": "offline_data",
+      "validation": "real_file_tested",
+      "description": "保留矩阵下标的文件存储曲线",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "export_experiment_file",
+      "implementation": "available",
+      "scope": "local_write",
+      "validation": "real_file_tested",
+      "description": "JSON/CSV导出，不覆盖已有文件",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "read_calibration",
+      "implementation": "available",
+      "scope": "offline_data",
+      "validation": "real_file_tested",
+      "description": "校准来源/维度读取，不写入仪器",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "inspect_vendor_installation",
+      "implementation": "available",
+      "scope": "offline_metadata",
+      "validation": "real_file_tested",
+      "description": "原件指纹、配置和运行前条件",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "decode_protocol_frame",
+      "implementation": "available",
+      "scope": "offline_protocol",
+      "validation": "synthetic_frame_tested",
+      "description": "离线帧校验和数据解析",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "protocol_catalog",
+      "implementation": "available",
+      "scope": "offline_protocol",
+      "validation": "synthetic_frame_tested",
+      "description": "44个常量及已知payload支持",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "connect_instrument",
+      "implementation": "conditional",
+      "scope": "hardware",
+      "validation": "injected_transport_tested",
+      "description": "显式COM打开并握手",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": [
+        "explicit_runtime_configuration_and_relevant_preflight"
+      ]
+    },
+    {
+      "id": "disconnect_instrument",
+      "implementation": "available",
+      "scope": "connection_lifecycle",
+      "validation": "injected_transport_tested",
+      "description": "仅关闭连接，不停止实验",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "prepare_run",
+      "implementation": "available",
+      "scope": "local_preflight",
+      "validation": "offline_tested",
+      "description": "XML预检与计划记录，不启动",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "start_run",
+      "implementation": "conditional",
+      "scope": "vendor_process",
+      "validation": "fake_process_tested",
+      "description": "仅受门控的XML进程启动，不等于设备启动",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": [
+        "explicit_runtime_configuration_and_relevant_preflight"
+      ]
+    },
+    {
+      "id": "stop_run",
+      "implementation": "conditional",
+      "scope": "hardware",
+      "validation": "injected_transport_tested",
+      "description": "串口停止请求，需后续设备确认",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": [
+        "explicit_runtime_configuration_and_relevant_preflight"
+      ]
+    },
+    {
+      "id": "get_run_data",
+      "implementation": "conditional",
+      "scope": "captured_data",
+      "validation": "injected_transport_tested",
+      "description": "真实串口采集或作业观测，无伪造运行数据",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": [
+        "explicit_runtime_configuration_and_relevant_preflight"
+      ]
+    },
+    {
+      "id": "list_runs",
+      "implementation": "available",
+      "scope": "local_metadata",
+      "validation": "framework_tested",
+      "description": "持久化本地启动记录",
+      "evidence": [],
+      "enabled": true,
+      "hardware_verified": false,
+      "conditions": []
+    },
+    {
+      "id": "connect_vendor_instrument",
+      "implementation": "conditional",
+      "hardware_verified": false,
+      "validation": "compiled_and_static_host_tested",
+      "enabled": true,
+      "evidence": [],
+      "scope": "hardware",
+      "description": "通过已编译.NET桥接调用已核对的厂商IInstrument连接",
+      "conditions": [
+        "hardware_enabled",
+        "explicit_COM",
+        "confirm=true",
+        "matching_vendor_build"
+      ]
+    },
+    {
+      "id": "prepare_thermal_run",
+      "implementation": "available",
+      "validation": "fake_host_tested",
+      "evidence": [
+        "integrations/dotnet_bridge/FunctionalTrialHost.cs"
+      ],
+      "description": "Prepare a fixed 40-cycle empty-block Gene-9660 program for the locally configured COM port and serial number, with optional FAM acquisition at 55 C.",
+      "enabled": true,
+      "hardware_verified": false,
+      "scope": "local_preflight",
+      "conditions": []
+    },
+    {
+      "id": "start_thermal_run",
+      "conditions": [
+        "hardware_enabled",
+        "configured_COM_port",
+        "confirm=true",
+        "matching_prepared_fingerprints",
+        "configured_matching_serial_number"
+      ],
+      "implementation": "conditional",
+      "validation": "fake_host_tested",
+      "evidence": [
+        "integrations/dotnet_bridge/FunctionalTrialHost.cs"
+      ],
+      "description": "MCP启动持久后台原厂温控宿主，运行期间保持设备独占锁",
+      "enabled": true,
+      "hardware_verified": false,
+      "scope": "hardware"
+    },
+    {
+      "id": "get_thermal_run_status",
+      "implementation": "available",
+      "validation": "fake_host_tested",
+      "evidence": [
+        "integrations/dotnet_bridge/FunctionalTrialHost.cs"
+      ],
+      "description": "读取原厂宿主温度/采集事件及终态，温控与荧光返回分开，不占用串口",
+      "enabled": true,
+      "hardware_verified": false,
+      "scope": "captured_data",
+      "conditions": []
+    },
+    {
+      "id": "request_thermal_run_stop",
+      "conditions": [
+        "hardware_enabled",
+        "configured_COM_port",
+        "confirm=true",
+        "matching_prepared_fingerprints",
+        "configured_matching_serial_number"
+      ],
+      "implementation": "conditional",
+      "validation": "fake_host_tested",
+      "evidence": [
+        "integrations/dotnet_bridge/FunctionalTrialHost.cs"
+      ],
+      "description": "向限定温控作业写入停止请求，等待设备终态证据",
+      "enabled": true,
+      "hardware_verified": false,
+      "scope": "hardware"
+    }
+  ],
+  "unsupported": [
+    {
+      "id": "direct_serial_start",
+      "reason": "完整SendLight/SendRunStage准备与校准链尚未验证；不发送裸r"
+    },
+    {
+      "id": "xml_stop",
+      "reason": "没有已验证的原软件IPC停止接口；不杀进程代替停止仪器"
+    },
+    {
+      "id": "recalculate_ct_hrm",
+      "reason": "未验证原生算法封送和结果等价性；只读文件保存结果"
+    },
+    {
+      "id": "upper_service_control",
+      "reason": "缺真实对端和双向编码证据；不建立虚构服务"
+    }
+  ]
+}

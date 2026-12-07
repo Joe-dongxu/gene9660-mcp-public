@@ -1,0 +1,14 @@
+{
+  "format_version": "0.2",
+  "mode": "local",
+  "adapter": "offline",
+  "transport": "stdio",
+  "hardware_enabled": false,
+  "xml_launch_enabled": false,
+  "vendor_root": ".vendor/Gene-9660",
+  "serial": {
+    "port": null,
+    "feature": null,
+    "expected_serial": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gene9660-mcp:data-export:1",
+  "title": "Gene-9660 offline stored-data export",
+  "type": "object",
+  "required": ["summary"],
+  "properties": {
+    "summary": {"type": "object", "required": ["kind", "provenance", "counts"]},
+    "section": {"enum": ["data", "results", "temperatures"]},
+    "records": {"type": "array", "items": {"type": "object", "required": ["source", "stored"]}},
+    "data": {"type": "object", "required": ["provenance", "streams"], "properties": {
+      "streams": {"type": "array", "items": {"type": "object", "required": ["root_id", "objects", "libraries"]}}
+    }}
+  },
+  "oneOf": [{"required": ["data"]}, {"required": ["section", "records"]}]
+}

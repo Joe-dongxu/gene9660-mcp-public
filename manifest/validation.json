@@ -1,0 +1,17 @@
+{
+  "format_version": "0.3",
+  "supported_model": "Gene-9660",
+  "sources": [],
+  "supported_profile": {
+    "well_count": 96,
+    "channel_count": 6,
+    "plate_type": "Pt96",
+    "instrument_version_code": 5
+  },
+  "validation_scope": "Offline installation, configurable device targeting, supported vendor-build checks and synthetic worker tests.",
+  "limitations": [
+    "Each recipient must verify the connected instrument identity and complete local preflight.",
+    "The fixed no-acquisition and FAM empty-block programs retain the existing thermal limits.",
+    "New installations require their own device validation. Ct/HRM and general sample amplification are outside this release scope."
+  ]
+}

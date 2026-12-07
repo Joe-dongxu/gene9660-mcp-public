@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/device.schema.json",
+  "format_version": "0.2",
+  "node_id": "gene9660-local",
+  "project_name": "gene9660-mcp",
+  "software_identified": "Gene-9660",
+  "instrument_model": "Gene-9660",
+  "serial_number": null,
+  "firmware_version": null,
+  "feature_profile": {
+    "instrument_version_code": 5,
+    "channel_count": 6,
+    "plate_type": "Pt96",
+    "well_count": 96,
+    "is_2014": true,
+    "continuous_collection": false,
+    "three_step_temperature": false,
+    "source": "supported_model_profile_checked_at_connection"
+  },
+  "well_count": 96,
+  "well_count_source": "supported_model_profile",
+  "mhs_compatibility": "concept-aligned-only; official SDK/spec not integrated",
+  "stage": "implemented_offline",
+  "hardware_verified": false,
+  "limits": {
+    "temperature_c": null,
+    "hold_seconds": null,
+    "max_cycles": null,
+    "channels": null,
+    "sample_volume_ul": null
+  },
+  "identity_note": "Only the Gene-9660 model with the supported Pt96, six-channel, version-code-5 profile is supported. The serial number is configured locally and checked against the connected instrument."
+}

@@ -1,0 +1,10 @@
+{
+  "hardware_enabled": false,
+  "xml_launch_enabled": false,
+  "serial": {
+    "port": "COM7",
+    "feature": null,
+    "expected_serial": "YOUR_INSTRUMENT_SERIAL"
+  },
+  "vendor_root": "C:/PCR/Vendor/Gene-9660"
+}

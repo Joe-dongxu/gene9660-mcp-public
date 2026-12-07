@@ -1,0 +1,10 @@
+{
+  "usb_bridge": "Silicon Labs CP2102",
+  "observed_vid": "10C4",
+  "observed_pid": "EA60",
+  "windows_driver": "CP210x Universal Windows Driver",
+  "official_download_page": "https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers",
+  "expected_device_name": "Silicon Labs CP210x USB to UART Bridge (COMx)",
+  "missing_driver_error_code": 28,
+  "wiring": "Connect the instrument communication cable originally attached to its supplied screen to the computer using the original connectors."
+}

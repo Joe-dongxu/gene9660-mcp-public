@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Structural draft only; no vendor program or validated device limits",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "well_count",
+    "stages"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "well_count": {
+      "const": 96
+    },
+    "stages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "repetitions",
+          "steps"
+        ],
+        "properties": {
+          "repetitions": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "temperature_c",
+                "hold_seconds",
+                "acquire"
+              ],
+              "properties": {
+                "temperature_c": {
+                  "type": "number"
+                },
+                "hold_seconds": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "acquire": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
